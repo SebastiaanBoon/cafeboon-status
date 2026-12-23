@@ -57,7 +57,7 @@ sites:
     url: https://pe-screener.cafeboon.com/healthz
 
 status-website:
-  baseUrl: /cafeboon-status
+  cname: status.cafeboon.com
   logoUrl: https://cloudalterego.cafeboon.com/assets/logo-192.png
   name: Cafe Boon status
   introTitle: "**Status of Enterprise Ego, Alter Ego, Sound Ego and PE Screener**"
